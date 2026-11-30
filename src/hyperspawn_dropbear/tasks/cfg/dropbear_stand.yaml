@@ -1,0 +1,13 @@
+task:
+  name: Dropbear-Stand
+  class_name: hyperspawn_dropbear.tasks.DropbearStandEnv
+  env_cfg:
+    _target_: hyperspawn_dropbear.tasks.DropbearStandCfg
+    sim_device: cuda:0
+    decimation: 2
+    robot_cfg:
+      spawn:
+        usd_path: "H:/dropbear/hyperspawn_isaacstack/isaac_assets/dropbear.usd"
+      # override base pinning if needed:
+      # articulations:
+      #   fix_root_link: true

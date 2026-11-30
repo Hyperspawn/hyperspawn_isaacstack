@@ -1,0 +1,10 @@
+# the 2025 plant USD: the same file dropbear_rl keeps in Git LFS (dropbear_model/Dropbear/usd/dropbear.usd)
+isaac_assets/dropbear.usd
+# the MJCF meshes and textures: the same files as dropbear_mjcf (meshes/, textures/); copy them here to convert
+source_mjcf/meshes/
+source_mjcf/textures/
+# run output
+logs/
+outputs/
+.vscode/
+*.egg-info/

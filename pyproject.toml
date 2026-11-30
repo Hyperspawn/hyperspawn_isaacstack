@@ -1,0 +1,18 @@
+[project]
+name = "hyperspawn-dropbear"
+version = "0.1.0"
+description = "Dropbear robot integration for Isaac Lab"
+requires-python = ">=3.11"
+dependencies = [
+    "isaaclab",   # installed already via Isaac Sim env; keep for clarity
+    "flatdict",
+    "h5py",
+    "gymnasium",  # Environment registration
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
