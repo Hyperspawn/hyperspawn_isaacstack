@@ -8,3 +8,5 @@ logs/
 outputs/
 .vscode/
 *.egg-info/
+__pycache__/
+*.pyc
